@@ -1,9 +1,15 @@
 Welcome to the SGV-LECC21-23 wiki!
 
 Este documento apresenta o Trabalho Pratico de Programação II. O mesmo procura ser o mais explicativo possível, de forma a facilitar o entendimento, mas, sempre que sentir que no/na desenho/codificação da solução tem a necessidade de tomar decisões sobre pontos que este enunciado não prevê, é livre de o fazer deste que discuta com o Professor e o mesmo aprove, para evitar que o Aluno desvie do contexto.
-Tema 1 : Sistema de Gestão de Farmácia.
+
+
+***
+
+
 **Tema 2 : Sistema de Gestão de Supermercado.** 
-Tema 3 : Sistema de Gestão do Parque de Estacionamento.
+
+
+***
 
 # Introdução
 Pretende-se com este trabalho especificar e modelar o comportamento de algo que conhecemos da realidade, um Sistema de Gestão. Resultando assim em uma solução que possa gerir vários Clientes, Produtos, Stock, Vendas e Relatórios.
